@@ -1,0 +1,14 @@
+/Users/filipe/Documents/TaskTrackerC#/bin/Debug/net10.0/TaskTrackerC#
+/Users/filipe/Documents/TaskTrackerC#/bin/Debug/net10.0/TaskTrackerC#.deps.json
+/Users/filipe/Documents/TaskTrackerC#/bin/Debug/net10.0/TaskTrackerC#.runtimeconfig.json
+/Users/filipe/Documents/TaskTrackerC#/bin/Debug/net10.0/TaskTrackerC#.dll
+/Users/filipe/Documents/TaskTrackerC#/bin/Debug/net10.0/TaskTrackerC#.pdb
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.GeneratedMSBuildEditorConfig.editorconfig
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.AssemblyInfoInputs.cache
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.AssemblyInfo.cs
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.csproj.CoreCompileInputs.cache
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.dll
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/refint/TaskTrackerC#.dll
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.pdb
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/TaskTrackerC#.genruntimeconfig.cache
+/Users/filipe/Documents/TaskTrackerC#/obj/Debug/net10.0/ref/TaskTrackerC#.dll
